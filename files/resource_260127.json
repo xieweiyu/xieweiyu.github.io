@@ -499,7 +499,8 @@
         "toc": {
             "list": ".directoryArea@tag.p!0",
             "name": "tag.a@text",
-            "url": "tag.a@href"
+            "url": "tag.a@href",
+            "nextUrl": "下一页@href"
         },
         "searchable": true,
         "discoverable": true
