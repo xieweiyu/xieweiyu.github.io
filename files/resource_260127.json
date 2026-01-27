@@ -480,7 +480,7 @@
             "intro": ".review.0@text",
             "tips": "head meta[property='og:novel:latest_chapter_name']@content",
             "category": "head meta[property='og:novel:category']@content",
-            "tocUrl": ".recommend h2:last-child a.0@href"
+            "tocUrl": "tag.h2.1@tag.a@href"
         },
         "content": {
             "content": "#chaptercontent@html",
