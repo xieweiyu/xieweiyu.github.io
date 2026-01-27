@@ -497,7 +497,7 @@
             "post": "t=1&keyword={{key}}&submit=搜索"
         },
         "toc": {
-            "list": "id.chapterlist@tag.p!0",
+            "list": ".directoryArea@tag.p",
             "name": "tag.a@text",
             "url": "tag.a@href"
         },
