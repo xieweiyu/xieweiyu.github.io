@@ -438,10 +438,10 @@
         "searchable": true,
         "discoverable": true
     },
-    {
+{
         "name": "👍 博仕书屋",
         "type": 10,
-        "api": "http://m.boshisw.com",
+        "api": "http://m.boshishuwu.com",
         "categories": [
             {
                 "url": "/boshi/xclass/0/{{page}}.html",
@@ -483,15 +483,15 @@
             "tocUrl": ".recommend h2:last-child a.0@href"
         },
         "content": {
-            "content": "id.chaptercontent@html##纯文字在线.*读请访问|Ps:书友们，.*|最快更新，无弹窗阅读请。|博仕最新章节|uc浏览器畅.*阅读完整|『加入书签，方便阅读』|博仕首发请记住本站",
-            "nextUrl": "id.pt_next@href"
+            "content": "#chaptercontent@html",
+            "nextUrl": "下一页@href"
         },
         "search": {
-            "list": "class.recommend@class.hot_sale",
-            "name": "class.title@text",
-            "author": "class.author.0@text##.*\\|",
-            "detailUrl": "tag.a@href",
-            "coverUrl": "tag.a.0@href##.*/(\\d+)_(\\d+)/##http://www.boshisw.com/files/article/image/$1/$2/$2s.jpg",
+            "list": ".hot_sale",
+            "name": ".title.0@text",
+            "author": ".author.0@text##作者：",
+            "detailUrl": "a.0@href",
+            "coverUrl": "img.0@data-original",
             "url": "/s.php",
             "method": "POST",
             "post": "t=1&keyword={{key}}&submit=搜索"
